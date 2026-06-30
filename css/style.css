@@ -1,0 +1,117 @@
+/* Mengatur tampilan keseluruhan halaman */
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    margin:0;
+    padding:0;
+}
+
+/* Container utama */
+.container{
+    width:80%;
+    margin:40px auto;
+    background:#fff;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0px 0px 10px rgba(0,0,0,0.2);
+}
+
+/* Judul */
+h2{
+    text-align:center;
+    color:#333;
+}
+
+/* Tombol tambah */
+.btn-tambah{
+    display:inline-block;
+    background:green;
+    color:white;
+    text-decoration:none;
+    padding:10px 15px;
+    border-radius:5px;
+    margin-bottom:15px;
+}
+
+.btn-tambah:hover{
+    background:darkgreen;
+}
+
+/* Tabel */
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+/* Header tabel */
+table th{
+    background:#007bff;
+    color:white;
+    padding:10px;
+}
+
+/* Isi tabel */
+table td{
+    padding:10px;
+    border:1px solid #ddd;
+}
+
+/* Efek hover */
+table tr:hover{
+    background:#f1f1f1;
+}
+
+/* Input */
+input[type=text],
+input[type=date],
+textarea,
+select{
+
+    width:100%;
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    box-sizing:border-box;
+
+}
+
+/* Tombol simpan dan update */
+button{
+
+    background:#007bff;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:5px;
+    cursor:pointer;
+
+}
+
+button:hover{
+
+    background:#0056b3;
+
+}
+
+/* Link kembali */
+a{
+
+    text-decoration:none;
+
+}
+
+/* Link edit */
+td a:first-child{
+
+    color:blue;
+    font-weight:bold;
+
+}
+
+/* Link hapus */
+td a:last-child{
+
+    color:red;
+    font-weight:bold;
+
+}
